@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prayer Wall — Joyful Turn | Osborn Matthew</title>
+<meta name="description" content="Send a prayer request to Joyful Turn, or stand with others in prayer. Whatever you're carrying, you don't have to carry it alone.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="index.html#top" class="nav-mark">Osborn <span class="nav-amp">&amp;</span> <b>Matthew</b></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#ministry">Ministry</a></li>
+      <li><a href="listen.html">Listen</a></li>
+      <li><a href="joyfulturn.html">Joyful Turn</a></li>
+      <li><a href="prayer.html" class="pill">Prayer</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO / FORM ============ -->
+<header class="prayer-hero" id="top">
+  <div class="wrap">
+    <svg class="candle-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+      <path d="M12 2c1.2 1.6 1.9 2.8 1.9 3.9a1.9 1.9 0 0 1-3.8 0C10.1 4.8 10.8 3.6 12 2z" stroke-linejoin="round"/>
+      <rect x="9.3" y="8.5" width="5.4" height="12" rx="1" />
+      <path d="M9.3 13h5.4" />
+    </svg>
+    <p class="eyebrow">WE'D BE HONORED TO PRAY</p>
+    <h1>Whatever you're carrying,<br>you don't have to carry it <em>alone</em>.</h1>
+    <p>Send a request below, or scroll down to stand with others in prayer. Every request is read and prayed over by the Joyful Turn team.</p>
+
+    <div class="prayer-form reveal in">
+      <form action="https://formsubmit.co/joyfulturn@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Prayer Request — Joyful Turn">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://osbornmatthew.com/prayer.html?sent=true">
+        <div class="field">
+          <label for="name">Your name (optional)</label>
+          <input type="text" id="name" name="Name" placeholder="Anonymous is okay too">
+        </div>
+        <div class="field">
+          <label for="location">City / country</label>
+          <input type="text" id="location" name="Location" placeholder="e.g. Trichy, India">
+        </div>
+        <div class="field">
+          <label for="request">Your prayer request</label>
+          <textarea id="request" name="Prayer Request" placeholder="Share as much or as little as you'd like..." required></textarea>
+        </div>
+        <div class="field">
+          <label for="visibility">Can we share this (anonymously) on the Prayer Wall to ask others to pray?</label>
+          <select id="visibility" name="Share on wall">
+            <option value="Yes, share anonymously">Yes, share anonymously</option>
+            <option value="No, keep it private">No, keep it private — just the team</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;">Send Prayer Request</button>
+        <p class="hint">Or email us directly at <a href="mailto:joyfulturn@gmail.com" style="color:var(--copper-light);">joyfulturn@gmail.com</a></p>
+      </form>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PRAYER WALL ============ -->
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">THE PRAYER WALL</p>
+      <h2>Stand with these brothers <span class="ink-mark">&amp; sisters<svg viewBox="0 0 210 20" preserveAspectRatio="none"><path d="M4 14 Q105 2 206 12"/></svg></span> 🙏</h2>
+      <p class="section-sub">Take a moment to pray for each of these — every request here was sent by someone just like you.</p>
+    </div>
+
+    <div class="prayer-list reveal reveal-stagger">
+      <div class="prayer-card" style="--i:0">
+        <p>Please pray for a young man working in Dubai who is facing struggles in his work and personal life. Pray that God will guide him, correct his path, and completely free him from addiction.</p>
+        <span>ANONYMOUS · DUBAI</span>
+      </div>
+      <div class="prayer-card" style="--i:1">
+        <p>Please pray for 7-year-old Steyn from Kanyakumari, who met with an accident and is currently in the ICU. Pray for his fast recovery and God's healing, and for the finances needed for treatment.</p>
+        <span>STEYN · KANYAKUMARI</span>
+      </div>
+      <div class="prayer-card" style="--i:2">
+        <p>Please pray for Christina's father from Trichy, whose right side has been affected by paralysis. Pray for God's healing, strength, and a fast recovery.</p>
+        <span>CHRISTINA · TRICHY</span>
+      </div>
+      <div class="prayer-card" style="--i:3">
+        <p>Please pray for young graduates currently looking for jobs — that God will open the right doors and bless them with work in their desired field.</p>
+        <span>OSBORN · FOUNDER</span>
+      </div>
+      <div class="prayer-card" style="--i:4">
+        <p>Please pray for a marriage that's going through a difficult season — for healing, forgiveness, and God's peace to fill the home again.</p>
+        <span>ANONYMOUS · CHENNAI</span>
+      </div>
+      <div class="prayer-card" style="--i:5">
+        <p>Please pray for my mother, who has been diagnosed with a long-term illness. Pray for strength for our family and complete healing from God.</p>
+        <span>PRIYA · MADURAI</span>
+      </div>
+      <div class="prayer-card" style="--i:6">
+        <p>Please pray for our Joyful Turn youth camp coming up next month — for safety in travel, open hearts, and lives that are truly turned back to Jesus.</p>
+        <span>JOYFUL TURN TEAM</span>
+      </div>
+      <div class="prayer-card" style="--i:7">
+        <p>Please pray for a student preparing for board exams — for a calm mind, sharp memory, and God's favor over the results.</p>
+        <span>ANONYMOUS · COIMBATORE</span>
+      </div>
+      <div class="prayer-card" style="--i:8">
+        <p>Please pray for a family member who has walked away from the faith — that God would pursue their heart and bring them home.</p>
+        <span>ANONYMOUS · BANGALORE</span>
+      </div>
+      <div class="prayer-card" style="--i:9">
+        <p>Please pray for provision — rent and school fees are due this month and it's been a tight season. Trusting God as our provider.</p>
+        <span>ANONYMOUS · TIRUCHIRAPPALLI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <span class="footer-mark">Osborn <b>Matthew</b></span>
+      <p class="footer-verse">"Return to Me, for I have redeemed you." — Isaiah 44:22</p>
+    </div>
+    <div class="footer-links">
+      <a href="joyfulturn.html">Joyful Turn</a>
+      <a href="listen.html">Listen</a>
+      <a href="mailto:joyfulturn@gmail.com">joyfulturn@gmail.com</a>
+      <a href="index.html">Osborn Matthew</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Joyful Turn · Built for the turning</p>
+    </div>
+  </div>
+</footer>
+
+<a href="joyfulturn.html" class="jt-float">
+  <img src="assets/logo.png" alt="">
+  <span>Joyful Turn →</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
