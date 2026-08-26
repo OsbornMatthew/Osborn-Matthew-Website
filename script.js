@@ -11,9 +11,13 @@ window.addEventListener('scroll', () => {
 if (toggle) {
   toggle.addEventListener('click', () => {
     links.classList.toggle('open');
+    nav.classList.toggle('menu-open', links.classList.contains('open'));
     toggle.setAttribute('aria-expanded', links.classList.contains('open'));
   });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open');
+    nav.classList.remove('menu-open');
+  }));
 }
 
 // ---- scroll reveal ----
