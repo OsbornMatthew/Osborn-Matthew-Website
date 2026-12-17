@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prayer Wall — Joyful Turn | Osborn Matthew</title>
+<meta name="description" content="Send a prayer request to Joyful Turn, or stand with others in prayer. Whatever you're carrying, you don't have to carry it alone.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+  <div class="wrap">
+    <a href="index.html" class="nav-brand">Osborn<b>Matthew</b></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">My Journey</a></li>
+      <li><a href="listen.html">Listen</a></li>
+      <li><a href="joyfulturn.html">Joyful Turn</a></li>
+      <li><a href="prayer.html" aria-current="page" class="active">Prayer Wall</a></li>
+    </ul>
+
+    <a href="#prayer-form-section" class="nav-cta nav-cta-desktop">Send Request →</a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main id="main-content">
+  <header class="page-hero on-dark">
+    <div class="wrap" style="max-width:760px;text-align:center;">
+      <p class="eyebrow">WE'D BE HONORED TO PRAY</p>
+      <h1>Whatever you're carrying, you don't have to carry it <em>alone</em>.</h1>
+      <p class="lead" style="margin:0 auto;">Send a prayer request below or stand with others on the Prayer Wall. Every request is read and prayed over by Osborn Matthew and the Joyful Turn team.</p>
+    </div>
+  </header>
+
+  <section class="section" id="prayer-form-section">
+    <div class="wrap">
+      <div id="prayerSentBanner" class="alert-banner" role="status" tabindex="-1" hidden>
+        <span aria-hidden="true">✓</span>
+        <span>Thank you — your prayer request has been sent. Our team is standing with you in prayer.</span>
+      </div>
+
+      <div class="prayer-layout">
+        <div class="editorial-copy reveal">
+          <p class="eyebrow">HOW WE PRAY</p>
+          <h2 class="section-heading" style="font-size:clamp(30px,3.6vw,44px);">
+            Real people. <span class="bronze-accent">Faithful prayer.</span>
+          </h2>
+          <p>Whether you are walking through sickness, family struggles, anxiety, academic pressure, or spiritual dryness, we believe Jesus hears and restores. You can remain completely anonymous or share your first name and city.</p>
+
+          <div class="facts-strip" style="grid-template-columns:1fr 1fr;margin-top:24px;">
+            <div class="fact-item">
+              <b>Private Option</b>
+              <span>Keep it strictly between you &amp; our team</span>
+            </div>
+            <div class="fact-item">
+              <b>Community Wall</b>
+              <span>Invite others to pray anonymously</span>
+            </div>
+          </div>
+
+          <p style="margin-top:26px;font-size:15px;">
+            Prefer email? Write directly to <a href="mailto:joyfulturn@gmail.com" class="text-link" style="display:inline;min-height:auto;">joyfulturn@gmail.com</a>.
+          </p>
+        </div>
+
+        <div class="prayer-form-card reveal">
+          <form action="https://formsubmit.co/joyfulturn@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Prayer Request — Joyful Turn">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://osbornmatthew.com/prayer.html?sent=true">
+
+            <div class="field">
+              <label for="name">Your Name (optional)</label>
+              <input type="text" id="name" name="Name" autocomplete="name" placeholder="Anonymous is okay too">
+            </div>
+
+            <div class="field">
+              <label for="location">City / Country (optional)</label>
+              <input type="text" id="location" name="Location" autocomplete="address-level2" placeholder="e.g. Trichy, India">
+            </div>
+
+            <div class="field">
+              <label for="request">Your Prayer Request <span style="color:var(--bronze-text);">*</span></label>
+              <textarea id="request" name="Prayer Request" placeholder="Share as much or as little as you'd like..." required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="visibility">Can we share this anonymously on the Prayer Wall?</label>
+              <select id="visibility" name="Share on wall">
+                <option value="Yes, share anonymously">Yes, share anonymously so others can pray</option>
+                <option value="No, keep it private">No, keep it private — just the team</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-bronze" style="width:100%;">Send Prayer Request →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-ivory" id="wall">
+    <div class="wrap">
+      <div class="section-head-center reveal">
+        <p class="eyebrow">THE PRAYER WALL</p>
+        <h2>Stand with these <span class="bronze-accent">brothers &amp; sisters</span></h2>
+        <p>Take a quiet moment to pray for each request — click “I Prayed” to stand in agreement with them.</p>
+      </div>
+
+      <div class="prayer-wall-grid reveal reveal-stagger">
+        <article class="prayer-card">
+          <p>Please pray for a young man working in Dubai who is facing struggles in his work and personal life. Pray that God will guide him, correct his path, and completely free him from addiction.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Anonymous · Dubai</span>
+            <button type="button" class="pray-btn" data-pray-id="1" data-base="18" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">18</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for 7-year-old Steyn from Kanyakumari, who met with an accident and is currently in the ICU. Pray for his fast recovery and God's healing, and for the finances needed for treatment.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Steyn · Kanyakumari</span>
+            <button type="button" class="pray-btn" data-pray-id="2" data-base="34" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">34</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for Christina's father from Trichy, whose right side has been affected by paralysis. Pray for God's healing, strength, and a fast recovery.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Christina · Trichy</span>
+            <button type="button" class="pray-btn" data-pray-id="3" data-base="27" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">27</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for young graduates currently looking for jobs — that God will open the right doors and bless them with work in their desired field.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Osborn · Founder</span>
+            <button type="button" class="pray-btn" data-pray-id="4" data-base="41" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">41</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for a marriage that's going through a difficult season — for healing, forgiveness, and God's peace to fill the home again.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Anonymous · Chennai</span>
+            <button type="button" class="pray-btn" data-pray-id="5" data-base="22" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">22</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for my mother, who has been diagnosed with a long-term illness. Pray for strength for our family and complete healing from God.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Priya · Madurai</span>
+            <button type="button" class="pray-btn" data-pray-id="6" data-base="29" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">29</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for our Joyful Turn youth camp coming up next month — for safety in travel, open hearts, and lives that are truly turned back to Jesus.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Joyful Turn Team</span>
+            <button type="button" class="pray-btn" data-pray-id="7" data-base="46" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">46</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for a student preparing for board exams — for a calm mind, sharp memory, and God's favor over the results.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Anonymous · Coimbatore</span>
+            <button type="button" class="pray-btn" data-pray-id="8" data-base="19" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">19</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for a family member who has walked away from the faith — that God would pursue their heart and bring them home.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Anonymous · Bangalore</span>
+            <button type="button" class="pray-btn" data-pray-id="9" data-base="31" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">31</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="prayer-card">
+          <p>Please pray for provision — rent and school fees are due this month and it's been a tight season. Trusting God as our provider.</p>
+          <div class="prayer-meta">
+            <span class="prayer-author">Anonymous · Tiruchirappalli</span>
+            <button type="button" class="pray-btn" data-pray-id="10" data-base="25" aria-pressed="false">
+              <span>🙏 I Prayed</span> · <span class="pray-count">25</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Joyful <b>Turn</b></p>
+        <p class="footer-bio">Standing with you in prayer. Founded by Osborn Matthew to call young hearts back to Jesus.</p>
+        <p class="footer-verse">“Return to Me, for I have redeemed you.” — Isaiah 44:22</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">My Journey</a></li>
+          <li><a href="listen.html">Listen &amp; Music</a></li>
+          <li><a href="joyfulturn.html">Joyful Turn</a></li>
+          <li><a href="prayer.html">Prayer Wall</a></li>
+          <li><a href="mailto:joyfulturn@gmail.com">joyfulturn@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Follow</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/joyfulturn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> @joyfulturn</a></li>
+          <li><a href="https://www.instagram.com/osbornmatthewai" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> @osbornmatthewai</a></li>
+          <li><a href="https://youtube.com/@osbornmatthew" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> YouTube</a></li>
+          <li><a href="https://open.spotify.com/artist/6VWpOqsfH3lkx9fxoZWzO8" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.4a.62.62 0 0 1-.85.21c-2.34-1.43-5.28-1.75-8.74-.96a.62.62 0 0 1-.28-1.21c3.79-.87 7.05-.5 9.66 1.1.3.18.39.57.21.86zm1.22-2.73a.78.78 0 0 1-1.07.26c-2.68-1.65-6.76-2.13-9.93-1.16a.78.78 0 1 1-.45-1.49c3.62-1.1 8.12-.56 11.2 1.32.37.22.49.7.25 1.07zm.1-2.85C14.8 8.93 9.46 8.75 6.33 9.72a.93.93 0 1 1-.54-1.78c3.6-1.1 9.46-.89 13.16 1.36a.93.93 0 0 1-.98 1.58z"/></svg> Spotify</a></li>
+          <li><a href="https://music.apple.com/us/artist/osborn-matthew/1596066156" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.94 1.5c.1 1.3-.4 2.55-1.1 3.46-.74.96-2 1.7-3.18 1.6-.13-1.24.43-2.56 1.16-3.4.78-.93 2.1-1.66 3.12-1.66zM20.7 17.1c-.36.84-.78 1.6-1.27 2.3-.7 1-1.5 2-2.7 2-1.13 0-1.5-.7-2.85-.7-1.36 0-1.8.68-2.87.72-1.18.04-2.07-1.05-2.78-2.05-1.4-2-2.55-5.7-1.07-8.2.73-1.26 2.05-2.05 3.47-2.07 1.13-.02 1.85.74 2.78.74.92 0 1.5-.74 2.85-.74.6 0 2.2.06 3.17 1.86-.08.05-1.9 1.1-1.88 3.27.02 2.6 2.24 3.46 2.27 3.47-.02.06-.36 1.18-1.12 2.4z"/></svg> Apple Music</a></li>
+          <li><a href="https://www.facebook.com/Osbornmatthewai" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg> Facebook</a></li>
+          <li><a href="https://x.com/osbornmatthewai?s=21" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.1 8.13L23 22h-6.8l-5.32-6.96L4.6 22H1.5l7.66-8.76L1 2h6.96l4.8 6.36L18.9 2zm-2.4 18h1.9L7.6 4h-2L16.5 20z"/></svg> X (Twitter)</a></li>
+          <li><a href="https://www.threads.com/@osbornmatthewai" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 22c-3.1 0-5.4-1-7-3-1.4-1.8-2.1-4.2-2.1-7s.7-5.2 2.1-7c1.6-2 3.9-3 7-3 2.6 0 4.6.7 6 2.1 1.2 1.2 1.9 2.7 2.1 4.5l-2.1.3c-.2-1.4-.7-2.5-1.5-3.3-1-1-2.5-1.5-4.5-1.5-2.4 0-4.1.8-5.3 2.2-1 1.3-1.6 3.1-1.6 5.6 0 2.5.5 4.4 1.6 5.7 1.2 1.4 2.9 2.2 5.3 2.2 1.9 0 3.4-.5 4.4-1.4.9-.8 1.4-1.9 1.5-3.2.1-.9 0-1.8-.4-2.5-.4-.9-1.1-1.5-2-2-.1 1.3-.4 2.4-1.1 3.2-.8 1-2 1.5-3.5 1.5-1.2 0-2.2-.3-2.9-1-.7-.6-1.1-1.5-1.1-2.5 0-1 .4-1.9 1.2-2.5.9-.7 2.1-1.1 3.7-1.1.7 0 1.4.1 2 .2 0-.7-.2-1.3-.6-1.7-.5-.5-1.2-.8-2.2-.8-1.3 0-2.3.4-3 .9l-1.1-1.7c1.1-.8 2.6-1.3 4.2-1.3 1.6 0 2.9.5 3.7 1.3.8.8 1.2 1.9 1.3 3.2.7.2 1.4.5 1.9.9 1.2.9 1.9 2.1 2.1 3.5.2 1.7-.3 3.3-1.5 4.5-1.4 1.4-3.4 2.1-5.8 2.1zm.2-8.9c-1 0-1.8.2-2.3.6-.4.3-.6.7-.6 1.2 0 .4.2.8.5 1 .4.3.9.4 1.5.4.9 0 1.6-.3 2-.8.4-.5.6-1.2.6-2.1-.5-.2-1.1-.3-1.7-.3z"/></svg> Threads</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Joyful Turn · Built for the turning</p>
+      <nav class="footer-bottom-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">My Journey</a>
+        <a href="listen.html">Listen</a>
+        <a href="joyfulturn.html">Joyful Turn</a>
+        <a href="prayer.html">Prayer Wall</a>
+      </nav>
+      <div class="footer-socials" aria-label="Follow Joyful Turn and Osborn Matthew">
+        <a href="https://youtube.com/@osbornmatthew" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+        <a href="https://open.spotify.com/artist/6VWpOqsfH3lkx9fxoZWzO8" target="_blank" rel="noopener noreferrer" aria-label="Spotify"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.4a.62.62 0 0 1-.85.21c-2.34-1.43-5.28-1.75-8.74-.96a.62.62 0 0 1-.28-1.21c3.79-.87 7.05-.5 9.66 1.1.3.18.39.57.21.86zm1.22-2.73a.78.78 0 0 1-1.07.26c-2.68-1.65-6.76-2.13-9.93-1.16a.78.78 0 1 1-.45-1.49c3.62-1.1 8.12-.56 11.2 1.32.37.22.49.7.25 1.07zm.1-2.85C14.8 8.93 9.46 8.75 6.33 9.72a.93.93 0 1 1-.54-1.78c3.6-1.1 9.46-.89 13.16 1.36a.93.93 0 0 1-.98 1.58z"/></svg></a>
+        <a href="https://music.apple.com/us/artist/osborn-matthew/1596066156" target="_blank" rel="noopener noreferrer" aria-label="Apple Music"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.94 1.5c.1 1.3-.4 2.55-1.1 3.46-.74.96-2 1.7-3.18 1.6-.13-1.24.43-2.56 1.16-3.4.78-.93 2.1-1.66 3.12-1.66zM20.7 17.1c-.36.84-.78 1.6-1.27 2.3-.7 1-1.5 2-2.7 2-1.13 0-1.5-.7-2.85-.7-1.36 0-1.8.68-2.87.72-1.18.04-2.07-1.05-2.78-2.05-1.4-2-2.55-5.7-1.07-8.2.73-1.26 2.05-2.05 3.47-2.07 1.13-.02 1.85.74 2.78.74.92 0 1.5-.74 2.85-.74.6 0 2.2.06 3.17 1.86-.08.05-1.9 1.1-1.88 3.27.02 2.6 2.24 3.46 2.27 3.47-.02.06-.36 1.18-1.12 2.4z"/></svg></a>
+        <a href="https://www.instagram.com/joyfulturn" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/Osbornmatthewai" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="https://x.com/osbornmatthewai?s=21" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.1 8.13L23 22h-6.8l-5.32-6.96L4.6 22H1.5l7.66-8.76L1 2h6.96l4.8 6.36L18.9 2zm-2.4 18h1.9L7.6 4h-2L16.5 20z"/></svg></a>
+        <a href="https://www.threads.com/@osbornmatthewai" target="_blank" rel="noopener noreferrer" aria-label="Threads"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 22c-3.1 0-5.4-1-7-3-1.4-1.8-2.1-4.2-2.1-7s.7-5.2 2.1-7c1.6-2 3.9-3 7-3 2.6 0 4.6.7 6 2.1 1.2 1.2 1.9 2.7 2.1 4.5l-2.1.3c-.2-1.4-.7-2.5-1.5-3.3-1-1-2.5-1.5-4.5-1.5-2.4 0-4.1.8-5.3 2.2-1 1.3-1.6 3.1-1.6 5.6 0 2.5.5 4.4 1.6 5.7 1.2 1.4 2.9 2.2 5.3 2.2 1.9 0 3.4-.5 4.4-1.4.9-.8 1.4-1.9 1.5-3.2.1-.9 0-1.8-.4-2.5-.4-.9-1.1-1.5-2-2-.1 1.3-.4 2.4-1.1 3.2-.8 1-2 1.5-3.5 1.5-1.2 0-2.2-.3-2.9-1-.7-.6-1.1-1.5-1.1-2.5 0-1 .4-1.9 1.2-2.5.9-.7 2.1-1.1 3.7-1.1.7 0 1.4.1 2 .2 0-.7-.2-1.3-.6-1.7-.5-.5-1.2-.8-2.2-.8-1.3 0-2.3.4-3 .9l-1.1-1.7c1.1-.8 2.6-1.3 4.2-1.3 1.6 0 2.9.5 3.7 1.3.8.8 1.2 1.9 1.3 3.2.7.2 1.4.5 1.9.9 1.2.9 1.9 2.1 2.1 3.5.2 1.7-.3 3.3-1.5 4.5-1.4 1.4-3.4 2.1-5.8 2.1zm.2-8.9c-1 0-1.8.2-2.3.6-.4.3-.6.7-.6 1.2 0 .4.2.8.5 1 .4.3.9.4 1.5.4.9 0 1.6-.3 2-.8.4-.5.6-1.2.6-2.1-.5-.2-1.1-.3-1.7-.3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="joyfulturn.html" class="jt-float" aria-label="Visit Joyful Turn page">
+  <img src="assets/logo.png" alt="">
+  <span>Joyful Turn →</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
